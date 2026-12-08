@@ -54,7 +54,7 @@ function top(){const pct=Math.min(100,Math.round(steps/((chap&&CH()[chap].steps)
  return `<div class="top"><div class="bar" role="progressbar" aria-label="Story progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><div style="width:${pct}%"></div></div><button id="rs" aria-label="Restart story">↺ Restart</button></div>`;}
 function bind(){const r=document.getElementById('rs');if(r)r.onclick=start;bindMap();}
 function start(){pv('Start','start');steps=0;path=[];cur=null;chap=null;const m=S.meta;
- app.innerHTML=`${art(m.coverImage)}<span class="tag">${esc(m.museum)}</span><h1>${esc(m.title)}</h1><p>${esc(m.intro)}</p>
+ app.innerHTML=`${art(m.coverImage)}<span class="tag">${esc(m.museum)}</span><h1>${esc(m.title)}</h1><p class="press">As featured in the Cherokee Tribune</p><p>${esc(m.intro)}</p>
  <p class="meta">${esc(m.characterNote)}</p><button class="primary" id="go">Begin the depot story</button>${mapBtn()}${memLine()}${S.finale&&mem().filter(x=>CH()[x]).length>=Object.keys(CH()).length?'<button id="fin">📖 Open your full memory book</button>':''}${foot()}`;bindMap();
  document.getElementById('go').onclick=()=>{ga('game_start');show(S.start);};const f=document.getElementById('fin');if(f)f.onclick=finale;app.querySelector('h1').focus?.();}
 function show(id){cur=id;const n=S.scenes[id]||S.endings[id];if(!n){app.innerHTML='<p>Story error: missing "'+esc(id)+'"</p>';return;}
