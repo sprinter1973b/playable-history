@@ -1,0 +1,9 @@
+{
+  "name": "Playable History: Roswell",
+  "short_name": "Roswell History",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#1e3f4a"
+}
