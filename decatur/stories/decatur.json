@@ -1,0 +1,1908 @@
+{
+ "schemaVersion": 1,
+ "meta": {
+  "title": "Four Days at the River",
+  "museum": "Decatur, Alabama",
+  "expectedSteps": 5,
+  "coverImage": "cover",
+  "intro": "It is October 1864. You are Tess Mabry, 15, a fictional young person in Decatur, on the Tennessee River. You are not a soldier and not a real person. Make a handful of choices as Hood's army tries to cross the river, and see which buildings the sources say survived. About 5 minutes.",
+  "characterNote": "Tess Mabry, in this story, and Cal Reed, in the stop stories, are fictional. Real people are not given invented words or actions. Every “True history” note cites its sources. The Cherokee who were forced through Decatur, the enslaved people who built the bank, the soldiers of both armies, and the Scottsboro defendants were real.",
+  "cta": {
+   "label": "Plan a visit: Decatur historic walking tours",
+   "url": "https://www.decatur-al.gov/explore/things_to_do/museums_and_tours/historic_district_tours.php"
+  },
+  "credits": "Story illustrations are original drawings. Tour photographs are public-domain or Creative Commons images, credited on each photo and in IMAGE-CREDITS.md. Historical notes are cited on each screen. Sponsored by HomeSalesForce.com."
+ },
+ "images": {
+  "cover": {
+   "alt": "Simple drawing of a river landing and a columned bank",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"0\" y=\"150\" width=\"320\" height=\"36\" fill=\"#3d6f86\"/><rect x=\"70\" y=\"70\" width=\"180\" height=\"82\" fill=\"#8d4a3a\"/><polygon points=\"58,72 262,72 160,36\" fill=\"#d9d3c7\"/><rect x=\"86\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"118\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"150\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"182\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"214\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/></svg>"
+  },
+  "river": {
+   "alt": "Simple drawing of a river",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"0\" y=\"150\" width=\"320\" height=\"36\" fill=\"#3d6f86\"/></svg>"
+  },
+  "house": {
+   "alt": "Simple drawing of a house",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"78\" y=\"78\" width=\"164\" height=\"74\" fill=\"#cfc6b8\" stroke=\"#5a4030\" stroke-width=\"2\"/><polygon points=\"70,80 250,80 160,48\" fill=\"#6b4a2f\"/><rect x=\"148\" y=\"112\" width=\"24\" height=\"40\" fill=\"#3b2f2a\"/></svg>"
+  },
+  "bank": {
+   "alt": "Simple drawing of a bank with columns",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"70\" y=\"70\" width=\"180\" height=\"82\" fill=\"#8d4a3a\"/><polygon points=\"58,72 262,72 160,36\" fill=\"#d9d3c7\"/><rect x=\"86\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"118\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"150\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"182\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/><rect x=\"214\" y=\"78\" width=\"10\" height=\"70\" fill=\"#efe8da\"/></svg>"
+  },
+  "street": {
+   "alt": "Simple drawing of a row of shop buildings",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"20\" y=\"70\" width=\"70\" height=\"80\" fill=\"#a3684d\"/><rect x=\"100\" y=\"86\" width=\"60\" height=\"64\" fill=\"#c4a574\"/><rect x=\"170\" y=\"74\" width=\"80\" height=\"76\" fill=\"#8d5a45\"/></svg>"
+  },
+  "library": {
+   "alt": "Simple drawing of a library building",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"80\" y=\"64\" width=\"160\" height=\"88\" fill=\"#efe8da\" stroke=\"#5a4030\" stroke-width=\"3\"/><rect x=\"140\" y=\"108\" width=\"40\" height=\"44\" fill=\"#3b2f2a\"/></svg>"
+  },
+  "depot": {
+   "alt": "Simple drawing of a railroad depot",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"40\" y=\"78\" width=\"240\" height=\"70\" fill=\"#efe8da\" stroke=\"#5a4030\"/><rect x=\"40\" y=\"148\" width=\"240\" height=\"8\" fill=\"#5a6a62\"/><rect x=\"130\" y=\"100\" width=\"60\" height=\"48\" fill=\"#3b2f2a\"/></svg>"
+  },
+  "court": {
+   "alt": "Simple drawing of a courthouse",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"50\" y=\"58\" width=\"220\" height=\"94\" fill=\"#d9d3c7\" stroke=\"#5a4030\"/><rect x=\"140\" y=\"112\" width=\"40\" height=\"40\" fill=\"#3b2f2a\"/></svg>"
+  },
+  "park": {
+   "alt": "Simple drawing of trees in a park",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><circle cx=\"90\" cy=\"110\" r=\"22\" fill=\"#6d8a4a\"/><circle cx=\"160\" cy=\"100\" r=\"28\" fill=\"#5d7a42\"/><circle cx=\"230\" cy=\"112\" r=\"20\" fill=\"#6d8a4a\"/></svg>"
+  },
+  "theatre": {
+   "alt": "Simple drawing of a theatre with a marquee",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"70\" y=\"70\" width=\"180\" height=\"82\" fill=\"#6b3a4a\"/><rect x=\"100\" y=\"58\" width=\"120\" height=\"16\" fill=\"#e7c56a\"/></svg>"
+  },
+  "refuge": {
+   "alt": "Simple drawing of water and a bird in flight",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><ellipse cx=\"160\" cy=\"120\" rx=\"70\" ry=\"18\" fill=\"#3d6f86\"/><path d=\"M120 90 q20 -30 40 0\" fill=\"none\" stroke=\"#5a6a62\" stroke-width=\"4\"/></svg>"
+  },
+  "book": {
+   "alt": "Simple drawing of an open memory book",
+   "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#d7e4ea\"/><rect y=\"150\" width=\"320\" height=\"50\" fill=\"#6d7a62\"/><rect x=\"70\" y=\"55\" width=\"90\" height=\"100\" fill=\"#f8f1e0\" stroke=\"#8a6a45\" stroke-width=\"3\"/><rect x=\"160\" y=\"55\" width=\"90\" height=\"100\" fill=\"#f8f1e0\" stroke=\"#8a6a45\" stroke-width=\"3\"/></svg>"
+  }
+ },
+ "sources": [
+  {
+   "id": "eoa-decatur",
+   "title": "Encyclopedia of Alabama – Decatur",
+   "url": "https://encyclopediaofalabama.org/article/decatur/"
+  },
+  {
+   "id": "eoa-bank",
+   "title": "Encyclopedia of Alabama – Old State Bank",
+   "url": "https://encyclopediaofalabama.org/article/old-state-bank/"
+  },
+  {
+   "id": "eoa-battle",
+   "title": "Encyclopedia of Alabama – Battle of Decatur",
+   "url": "https://encyclopediaofalabama.org/article/battle-of-decatur/"
+  },
+  {
+   "id": "eoa-depot",
+   "title": "Encyclopedia of Alabama – Decatur Union Depot Museum",
+   "url": "https://encyclopediaofalabama.org/article/decatur-union-depot-museum/"
+  },
+  {
+   "id": "eoa-carnegie",
+   "title": "Encyclopedia of Alabama – Carnegie Visual Arts Center",
+   "url": "https://encyclopediaofalabama.org/article/carnegie-visual-arts-center/"
+  },
+  {
+   "id": "old-decatur",
+   "title": "City of Decatur – Old Decatur Historic District tour (2024)",
+   "url": "https://www.decatur-al.gov/Documents/Explore/Things%20to%20Do/Museums%20and%20Tours/Historic%20District%20Tours/Old%20Decatur%20Tour.pdf"
+  },
+  {
+   "id": "albany",
+   "title": "City of Decatur – Albany Historic District tour",
+   "url": "https://www.decatur-al.gov/Documents/Explore/Things%20to%20Do/Museums%20and%20Tours/Historic%20District%20Tours/Albany%20Tour.pdf"
+  },
+  {
+   "id": "nps-rhodes",
+   "title": "National Park Service – Rhodes Ferry Park, Trail of Tears National Historic Trail",
+   "url": "https://home.nps.gov/places/rhodes-ferry-park.htm"
+  },
+  {
+   "id": "nps-tcd",
+   "title": "National Park Service – The Tuscumbia, Courtland & Decatur Railroad and Cherokee Removal",
+   "url": "https://www.nps.gov/articles/000/the-tuscumbia-courtland-decatur-railroad-transportation-during-the-cherokee-removal-1837-1839.htm"
+  },
+  {
+   "id": "nr-bank",
+   "title": "National Register – State Bank Building, Decatur Branch (NRIS 72000176)",
+   "url": "https://npgallery.nps.gov/AssetDetail/NRIS/72000176"
+  },
+  {
+   "id": "nr-dancy",
+   "title": "National Register nomination – Dancy-Polk House (NRIS 80000732)",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80000732_text"
+  },
+  {
+   "id": "nr-rhea",
+   "title": "National Register nomination – Rhea-McEntire House (NRIS 84000715)",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/84000715_text"
+  },
+  {
+   "id": "nr-depot",
+   "title": "National Register nomination – Southern Railway Depot (NRIS 80004470)",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80004470_text"
+  },
+  {
+   "id": "habs-rhea",
+   "title": "Library of Congress – HABS AL-364, Rhea-Burleson-McEntire House",
+   "url": "https://www.loc.gov/item/al0669/"
+  },
+  {
+   "id": "city-bank",
+   "title": "City of Decatur – Old State Bank",
+   "url": "https://www.cityofdecatural.com/departments/old-state-bank/"
+  },
+  {
+   "id": "abt-tour",
+   "title": "American Battlefield Trust – Old State Bank and Civil War Walking Tour",
+   "url": "https://www.battlefields.org/visit/heritage-sites/old-state-bank-and-civil-war-walking-tour"
+  },
+  {
+   "id": "abt-al",
+   "title": "American Battlefield Trust – Alabama battlefield priorities (Decatur, AL004, Class C)",
+   "url": "https://www.battlefields.org/sites/default/files/atoms/files/al.pdf"
+  },
+  {
+   "id": "sb-chron",
+   "title": "Famous Trials – The Scottsboro Boys Trials: A Chronology",
+   "url": "https://law2.umkc.edu/faculty/projects/fTrials/scottsboro/SB_chron.html"
+  },
+  {
+   "id": "designing",
+   "title": "Alabama Historical Commission – Designing Decatur (City of Decatur, 2020)",
+   "url": "https://ahc.alabama.gov/CLG_PDFs/Designing%20Decatur%20Booklet.pdf"
+  },
+  {
+   "id": "courthouse-close",
+   "title": "Morgan County Commission – Courthouse closing details",
+   "url": "https://morgancounty-al.gov/courthouse-closing-details/"
+  },
+  {
+   "id": "alacourt",
+   "title": "Alabama Administrative Office of Courts – Morgan County Courthouse, 302 Lee Street NE",
+   "url": "https://morgan.alacourt.gov/"
+  },
+  {
+   "id": "princess",
+   "title": "The Princess Theatre – official site",
+   "url": "https://princesstheatre.org/"
+  },
+  {
+   "id": "city-princess",
+   "title": "City of Decatur – Princess Theatre",
+   "url": "https://www.cityofdecatural.com/play/princess-theatre/"
+  },
+  {
+   "id": "daily-mallard",
+   "title": "Decatur Daily – Celebrating 52 years of the Point Mallard water park",
+   "url": "https://www.decaturdaily.com/news/morgan_county/decatur/celebrating-52-years-behind-the-creation-of-decaturs-water-park/article_257d5e98-6ab2-558e-b1da-77e739335eaa.html"
+  },
+  {
+   "id": "parks-mallard",
+   "title": "Decatur Parks and Recreation – Point Mallard Park",
+   "url": "https://decaturparks.com/locations/point-mallard-park/"
+  },
+  {
+   "id": "fws-about",
+   "title": "U.S. Fish and Wildlife Service – About Wheeler National Wildlife Refuge",
+   "url": "https://www.fws.gov/locations/wheeler-national-wildlife-refuge/about-us"
+  },
+  {
+   "id": "fws-refuge",
+   "title": "U.S. Fish and Wildlife Service – Wheeler National Wildlife Refuge visitor information",
+   "url": "https://www.fws.gov/refuge/wheeler"
+  },
+  {
+   "id": "fws-birds",
+   "title": "U.S. Fish and Wildlife Service – Winter Birding at Wheeler NWR (visitor center coordinates)",
+   "url": "https://www.fws.gov/sites/default/files/documents/2026-09/winter-birding-at-wheeler-nwr-guide-2026.pdf"
+  },
+  {
+   "id": "eo-7926",
+   "title": "American Presidency Project – Executive Order 7926, July 7, 1938",
+   "url": "https://www.presidency.ucsb.edu/documents/executive-order-7926-establishing-wheeler-migratory-waterfowl-refuge"
+  }
+ ],
+ "start": "s1",
+ "route": [
+  {
+   "stop": 1,
+   "name": "Rhodes Ferry Park",
+   "address": "100 Market Street NE · 34.613673, -86.979701",
+   "maps": "34.613673,-86.979701",
+   "blurb": "The National Park Service lists this park at 100 Market Street NE as a historic site on the Trail of Tears National Historic Trail. The city of Decatur's Old Decatur tour says the settlement was first called Rhodes Ferry Landing, after Dr. Henry W. Rhodes, who operated the ferry across the Tennessee River, and that the city was renamed Decatur in 1821 for Commodore Stephen Decatur and incorporated in 1826. The Encyclopedia of Alabama dates the name to June 16, 1820, and the incorporation to 1826. The Park Service writes that 2,300 Cherokee passed through Decatur in 1837 and 1838, arriving on steamboats and flatboats, then boarding train cars for Tuscumbia Landing, the only railway used in Indian removal. The park page, updated May 12, 2026, says the site is currently closed. Check with the city before you go.",
+   "sources": [
+    "nps-rhodes",
+    "old-decatur",
+    "eoa-decatur",
+    "nps-tcd"
+   ],
+   "quiz": {
+    "q": "How many Cherokee does the National Park Service say passed through Decatur in 1837 and 1838?",
+    "options": [
+     "About 2,300",
+     "About 200",
+     "None; the railroad was not used"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/1.jpg",
+    "alt": "A brick path leading to a railed overlook above the Tennessee River at Rhodes Ferry Park",
+    "caption": "River overlook at Rhodes Ferry Park.",
+    "credit": "National Park Service, Public domain, via Wikimedia Commons. Resized.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_viewpoint,_near_railroad_tracks,_overlooking_Wheeler_Lake_in_Decatur,_Alabama_(78ac9754-fb11-4827-91e2-6e18c6ec329b).JPG"
+   }
+  },
+  {
+   "stop": 2,
+   "name": "Rhea-Burleson-McEntire House",
+   "address": "120 Sycamore Street · 34.617220, -86.984720",
+   "maps": "34.617220,-86.984720",
+   "blurb": "The National Register nomination describes a two-story brick house facing Sycamore Street, about a hundred yards south of the Tennessee River, with a mid-19th-century cast-iron fence. It was built for merchant John S. Rhea. During the Civil War it was known as the Burleson house and served more than once as a command post for Federal and Confederate forces that occupied Decatur between 1862 and 1865. The nomination says legends that Sherman, Grant, or Albert Sidney Johnston stayed here cannot be substantiated. It calls the house one of three buildings that survived the Civil War destruction of Decatur. The Historic American Buildings Survey dates initial construction to 1832; the National Register lists 1836. The house is private. Please view it from the street.",
+   "sources": [
+    "nr-rhea",
+    "habs-rhea"
+   ],
+   "quiz": {
+    "q": "What does the National Register nomination say this house was used for during the Civil War?",
+    "options": [
+     "A command post for occupying forces",
+     "The county courthouse",
+     "A railroad depot"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/2.jpg",
+    "alt": "The Rhea-McEntire House, a two-story house with tall columns, behind an iron fence",
+    "caption": "Rhea-Burleson-McEntire House.",
+    "credit": "Chris Pruitt, CC BY-SA 3.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhea-McEntire_House_July_2010_01.jpg"
+   }
+  },
+  {
+   "stop": 3,
+   "name": "Dancy-Polk House",
+   "address": "901 Railroad Street NW · 34.614765, -86.985125",
+   "maps": "34.614765,-86.985125",
+   "blurb": "The National Register nomination lists this house at 901 Railroad Street NW, built in 1829 for Colonel Francis Dancy, and calls it the oldest remaining structure in Decatur and one of two early homes to survive the Civil War. The city tour says it was later the Polk Hotel, a stop for railroad travelers, and that Union forces used the site as headquarters. The house is private. The city tour says it can be seen from the west end of the Old State Bank parking lot, and from a pedestrian bridge over the railroad tracks.",
+   "sources": [
+    "nr-dancy",
+    "old-decatur"
+   ],
+   "quiz": {
+    "q": "In what year was the Dancy-Polk House built?",
+    "options": [
+     "1829",
+     "1864",
+     "1905"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/3.jpg",
+    "alt": "The Dancy-Polk House in Decatur",
+    "caption": "Dancy-Polk House.",
+    "credit": "Chris Pruitt, CC BY-SA 3.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dancy-Polk_House_June_2013_1.jpg"
+   }
+  },
+  {
+   "stop": 4,
+   "name": "Old State Bank",
+   "address": "925 Bank Street NE · 34.614314, -86.983646",
+   "maps": "34.614314,-86.983646",
+   "blurb": "The National Register listing and the city tour place the Old State Bank at 925 Bank Street NE. The Encyclopedia of Alabama gives 952 Bank Street NE. The branch of the Bank of the State of Alabama opened here on July 29, 1833. The Encyclopedia of Alabama says the building is believed to be the oldest surviving bank building in Alabama, with five stone columns, and that most of the construction was done by enslaved workers from the plantation of James Fennell. It served as a Union field hospital, storehouse, and headquarters. The encyclopedia says it was one of only three buildings that survived the war; the city tour says four. It was listed on the National Register in 1972 and opened as a museum in 1984. The city says the museum is closed for structural renovations, with no completion date announced.",
+   "sources": [
+    "eoa-bank",
+    "old-decatur",
+    "nr-bank",
+    "city-bank"
+   ],
+   "quiz": {
+    "q": "When did the Decatur branch of the state bank open?",
+    "options": [
+     "July 29, 1833",
+     "October 26, 1864",
+     "March 27, 1933"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/4.jpg",
+    "alt": "The Old State Bank, a brick building with five tall columns",
+    "caption": "Old State Bank.",
+    "credit": "Chris Pruitt, CC BY-SA 3.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_State_Bank_Decatur_July_2010_01.jpg"
+   }
+  },
+  {
+   "stop": 5,
+   "name": "Historic Bank Street",
+   "address": "Bank Street NE · 34.613313, -86.984424",
+   "maps": "34.613313,-86.984424",
+   "blurb": "The city of Decatur's Old Decatur tour describes Historic Bank Street as mostly late-19th and early-20th-century buildings, rebuilt after fires that destroyed earlier downtown buildings. The tour asks visitors to notice remnants of bricks and rails down the center of the street, where trolleys once connected the downtowns of Old Decatur and Albany. Buildings on this street are privately owned unless a sign says otherwise.",
+   "sources": [
+    "old-decatur"
+   ],
+   "quiz": {
+    "q": "What does the city tour say once ran down the center of Bank Street?",
+    "options": [
+     "Trolleys connecting Old Decatur and Albany",
+     "A canal from the Tennessee River",
+     "The Tuscumbia railroad's only track"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/5.jpg",
+    "alt": "Buildings along Bank Street in Decatur",
+    "caption": "Bank Street.",
+    "credit": "Chris Pruitt, CC BY-SA 3.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_Street_Decatur_July_2010_01.jpg"
+   }
+  },
+  {
+   "stop": 6,
+   "name": "Carnegie Visual Arts Center",
+   "address": "207 Church Street NE · 34.611649, -86.982049",
+   "maps": "34.611649,-86.982049",
+   "blurb": "The Encyclopedia of Alabama says the Carnegie Library of Decatur opened in 1904, cost $8,500, and served as the city's public library until 1973. It was later a children's library and then a youth center for First Baptist Church. After renovation, the Carnegie Visual Arts Center opened on April 11, 2003, in the Bank Street-Old Decatur Historic District. The city tour says the center is open to the public at no charge. Hours change; check before you visit.",
+   "sources": [
+    "eoa-carnegie",
+    "old-decatur"
+   ],
+   "quiz": {
+    "q": "What was this building before it became an arts center?",
+    "options": [
+     "Decatur's Carnegie library",
+     "The Old State Bank",
+     "The Princess Theatre"
+    ],
+    "answer": 0
+   },
+   "photo": null
+  },
+  {
+   "stop": 7,
+   "name": "Decatur Union Depot",
+   "address": "701 Railroad Street NW · 34.613307, -86.986495",
+   "maps": "34.613307,-86.986495",
+   "blurb": "The Encyclopedia of Alabama says the Southern Railway built this depot in 1905, most likely designed or overseen by Frank Pierce Milburn, and that it was called Union Depot because both the Southern Railway and the Louisville & Nashville used it. Passenger service lasted until 1979, when Amtrak ended the Floridian. The building was listed on the National Register in 1980, renovated, and dedicated as a museum on March 26, 2016. The city tour notes that Decatur's railroad history reaches back to the 1830s and the Tuscumbia, Courtland and Decatur Railroad. The encyclopedia lists the museum at 701 Railroad Street NW, with free admission.",
+   "sources": [
+    "eoa-depot",
+    "old-decatur",
+    "nr-depot"
+   ],
+   "quiz": {
+    "q": "Why was the 1905 depot called a union depot?",
+    "options": [
+     "Two railroads used it",
+     "It was built by the Union army",
+     "It joined Decatur and Albany in 1927"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/7.jpg",
+    "alt": "The former Southern Railway depot in Decatur",
+    "caption": "Decatur Union Depot.",
+    "credit": "Chris Pruitt, CC BY-SA 3.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Railway_Depot_Decatur_July_2010_01.jpg"
+   }
+  },
+  {
+   "stop": 8,
+   "name": "Battle of Decatur riverfront",
+   "address": "Tennessee River railroad crossing · 34.619312, -86.979282",
+   "maps": "34.619312,-86.979282",
+   "blurb": "The Encyclopedia of Alabama dates the Battle of Decatur to October 26–29, 1864. Confederate general John Bell Hood tried to cross the Tennessee River here during the Franklin-Nashville Campaign. Brigadier General Robert S. Granger held the town with about 3,000 men against Hood's army, which the encyclopedia puts at 23,000. The 14th United States Colored Troops, led by Colonel Thomas J. Morgan, drove back Confederate artillerymen and disabled two guns. Two U.S. Navy gunboats arrived. Hood withdrew on October 29 and crossed farther west at Tuscumbia. The encyclopedia gives Confederate casualties as 450 and U.S. losses as 155, and says the delay contributed to Hood's failure to retake Nashville. The American Battlefield Trust classifies the Decatur battlefield as having lost its integrity: the fighting ground is now city streets. This pin is the river crossing, not a surviving fort.",
+   "sources": [
+    "eoa-battle",
+    "abt-tour",
+    "abt-al"
+   ],
+   "quiz": {
+    "q": "What did Hood's army fail to do at Decatur in October 1864?",
+    "options": [
+     "Cross the Tennessee River",
+     "Burn the Old State Bank",
+     "Capture Nashville that same week"
+    ],
+    "answer": 0
+   },
+   "photo": null
+  },
+  {
+   "stop": 9,
+   "name": "Morgan County Courthouse",
+   "address": "302 Lee Street NE · 34.606842, -86.985705",
+   "maps": "34.606842,-86.985705",
+   "blurb": "The present courthouse at 302 Lee Street NE was built in 1975–1976. The city's Designing Decatur booklet says the previous courthouse, built in 1928, was demolished in 1976, and that the Scottsboro Boys retrial was held in that earlier building. The Famous Trials chronology says Haywood Patterson's second trial began in Decatur on March 27, 1933, before Judge James Horton, after the U.S. Supreme Court in Powell v. Alabama ordered new trials. A jury convicted Patterson on April 9, 1933. On June 22, 1933, Horton set the conviction aside and granted a new trial. Later trials were held under Judge William Callahan. In 1935 the Supreme Court overturned convictions because African Americans had been excluded from the juries. The first trials, in 1931, were in Scottsboro, not Decatur. The county said the courthouse would close for renovations starting February 16, 2026.",
+   "sources": [
+    "designing",
+    "sb-chron",
+    "courthouse-close",
+    "alacourt"
+   ],
+   "quiz": {
+    "q": "Where were the 1933 Scottsboro Boys retrials held?",
+    "options": [
+     "In the Morgan County courthouse that stood here before 1976",
+     "In the Old State Bank",
+     "In Scottsboro only"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/9.jpg",
+    "alt": "The Morgan County Courthouse in Decatur, a concrete building with a sign over the entrance",
+    "caption": "Morgan County Courthouse, the 1975–1976 building. The 1933 trials were held in the earlier courthouse.",
+    "credit": "WeaponizingArchitecture, CC BY-SA 4.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morgan_County,_Alabama_Courthouse.jpg"
+   }
+  },
+  {
+   "stop": 10,
+   "name": "Delano Park",
+   "address": "825 Gordon Drive SE · 34.598133, -86.977204",
+   "maps": "34.598133,-86.977204",
+   "blurb": "The city's Albany tour says the Decatur Land Improvement and Furnace Company hired landscape architect Nathan Franklin Barrett to plan New Decatur, and that this park was created in 1887 as the center of that plan. Stone structures from the 1930s were designed by Carolyn Cortner Smith, described as Alabama's first woman architect. The park was later named for Franklin Delano Roosevelt. The tour says the garden was rebuilt in the early 2000s. New Decatur was renamed Albany in 1916. The Encyclopedia of Alabama says the legislature merged Albany and Decatur in 1927.",
+   "sources": [
+    "albany",
+    "eoa-decatur"
+   ],
+   "quiz": {
+    "q": "What town was this park planned for in 1887?",
+    "options": [
+     "New Decatur, later called Albany",
+     "Somerville",
+     "Tuscumbia"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/10.jpg",
+    "alt": "The rose garden at Delano Park in Decatur",
+    "caption": "Rose garden at Delano Park.",
+    "credit": "Chris Pruitt, CC BY-SA 3.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delano_Park_Rose_Garden_June_2013.jpg"
+   }
+  },
+  {
+   "stop": 11,
+   "name": "Second Avenue, Albany",
+   "address": "Second Avenue NE · 34.604608, -86.984658",
+   "maps": "34.604608,-86.984658",
+   "blurb": "The Albany tour says New Decatur's main commercial street was 2nd Avenue, and that Decatur and Albany were separate towns, divided by Lee Street, until the legislature merged them in 1927. The united city then had a population of between 7,000 and 8,000. The tour says Second Avenue remains a retail street of shops and restaurants, and that many original buildings housed hotels and stores with living quarters above. The Encyclopedia of Alabama says New Decatur was promoted from 1886 by the Decatur Land, Improvement, and Furnace Company, and that residents voted in September 1916 to change the name to Albany.",
+   "sources": [
+    "albany",
+    "eoa-decatur"
+   ],
+   "quiz": {
+    "q": "When did the Alabama legislature merge Albany and Decatur?",
+    "options": [
+     "1927",
+     "1864",
+     "1970"
+    ],
+    "answer": 0
+   },
+   "photo": null
+  },
+  {
+   "stop": 12,
+   "name": "Princess Theatre",
+   "address": "112 Second Avenue NE · 34.604608, -86.984658",
+   "maps": "34.604608,-86.984658",
+   "blurb": "The Princess Theatre's own site gives the address as 112 Second Avenue NE. The city of Decatur says the building was built in 1887 as a horse stable for the Casa Grande Hotel and became a theatre in 1919. The city's Albany tour says it opened as a silent-film and vaudeville house, received an Art Deco look in a 1941 facelift, and has a marquee with more than 3,000 feet of neon tubing. The city bought the closed movie house in 1978. After renovation it reopened in 1983 as a performing-arts center. The Encyclopedia of Alabama also dates the theatre conversion to 1919.",
+   "sources": [
+    "princess",
+    "city-princess",
+    "albany",
+    "eoa-decatur"
+   ],
+   "quiz": {
+    "q": "What was the Princess Theatre building before it became a theatre?",
+    "options": [
+     "A livery stable for the Casa Grande Hotel",
+     "The county courthouse",
+     "A Carnegie library"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/12.jpg",
+    "alt": "The Princess Theatre on Second Avenue in Decatur",
+    "caption": "Princess Theatre.",
+    "credit": "Chris Pruitt, CC BY-SA 3.0, via Wikimedia Commons. Resized.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princess_Theatre_July_2010_01.jpg"
+   }
+  },
+  {
+   "stop": 13,
+   "name": "Point Mallard Park",
+   "address": "Point Mallard Drive SE · 34.592532, -86.955305",
+   "maps": "34.592532,-86.955305",
+   "blurb": "The Encyclopedia of Alabama calls Point Mallard one of Alabama's largest recreational facilities and says the park includes the J. Gilmer Blackburn Aquatic Center. Designing Decatur says former mayor J. Gilmer Blackburn wanted a wave pool after seeing wave-making pools in Germany, that the Point Mallard Authority formed in 1967, and that the wave pool opened in August 1970, a year after the first U.S. wave pool opened in Tempe, Arizona. The Decatur Daily says the water park opened to the public on August 8, 1970, on land the Tennessee Valley Authority had held. The park hosts the Alabama Jubilee Hot Air Balloon Classic. This stop is a drive from downtown.",
+   "sources": [
+    "eoa-decatur",
+    "designing",
+    "daily-mallard",
+    "parks-mallard"
+   ],
+   "quiz": {
+    "q": "When did the Point Mallard water park open?",
+    "options": [
+     "August 1970",
+     "July 1938",
+     "October 1864"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/13.jpg",
+    "alt": "A red, white, and blue hot air balloon with three stars, at the balloon festival in Decatur",
+    "caption": "Alabama Jubilee balloon festival at Point Mallard Park, 2010. The balloon carries the Tennessee flag.",
+    "credit": "Carol M. Highsmith, Public domain, via Wikimedia Commons. Resized.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Jubilee_Festival,_Decatur,_Alabama.png"
+   }
+  },
+  {
+   "stop": 14,
+   "name": "Wheeler National Wildlife Refuge",
+   "address": "3121 Visitor Center Road · 34.548000, -86.950500",
+   "maps": "34.548000,-86.950500",
+   "blurb": "The U.S. Fish and Wildlife Service says President Franklin D. Roosevelt established Wheeler National Wildlife Refuge on July 7, 1938, as a refuge and breeding ground for migratory birds. It was the first refuge placed on a hydroelectric reservoir. The refuge covers about 35,000 acres and supports more than 295 bird species, including sandhill cranes and a small number of whooping cranes. The visitor center is at 3121 Visitor Center Road, Decatur. A Fish and Wildlife Service winter birding guide gives the visitor-center coordinates as 34.5480, -86.9505. Hours change with the season. This stop is a drive from downtown.",
+   "sources": [
+    "fws-about",
+    "fws-refuge",
+    "fws-birds",
+    "eo-7926"
+   ],
+   "quiz": {
+    "q": "When was Wheeler National Wildlife Refuge established?",
+    "options": [
+     "July 7, 1938",
+     "August 8, 1970",
+     "July 29, 1833"
+    ],
+    "answer": 0
+   },
+   "photo": {
+    "src": "images/14.jpg",
+    "alt": "Young whooping cranes beside a holding pen and water at Wheeler National Wildlife Refuge",
+    "caption": "Juvenile whooping cranes at Wheeler National Wildlife Refuge, 2012.",
+    "credit": "U.S. Fish and Wildlife Service, Public domain, via Wikimedia Commons. Resized.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Whooping_Cranes_Leaving_a_Holding_Pen_(6852823869).jpg"
+   }
+  }
+ ],
+ "scenes": {
+  "s1": {
+   "title": "Rain on the River",
+   "when": "October 26, 1864",
+   "image": "river",
+   "stop": 1,
+   "text": [
+    "Heavy rain is falling. Word moves through town that a Confederate army is surrounding Decatur. You are Tess Mabry, a fictional witness. You stay off the riverbank and out of the soldiers' way.",
+    "Your family asks whether you should go toward the bank or toward the brick house by the river."
+   ],
+   "fact": "The Encyclopedia of Alabama says that on October 26, 1864, in heavy rain, Confederate general John Bell Hood ordered his army to surround Decatur. He wanted to cross the Tennessee River and move into Tennessee. A federal pontoon bridge and the railroad junction made the town a likely crossing.",
+   "sources": [
+    "eoa-battle"
+   ],
+   "choices": [
+    {
+     "label": "Go toward the Old State Bank",
+     "next": "s2a"
+    },
+    {
+     "label": "Go toward the brick house on Sycamore Street",
+     "next": "s2b"
+    }
+   ]
+  },
+  "s2a": {
+   "title": "The Bank as a Hospital",
+   "when": "October 1864",
+   "image": "bank",
+   "stop": 4,
+   "text": [
+    "The Old State Bank has thick walls. Union troops have used it as a hospital, a storehouse, and headquarters. You are not a nurse and not a soldier. You carry water only as far as the story allows, and you do not invent what the wounded said.",
+    "The columns already carry marks from earlier fighting."
+   ],
+   "fact": "The Encyclopedia of Alabama says that from 1861 the bank was occupied by Union troops and used as a field hospital, storehouse, and headquarters. The vault's 22-inch walls sheltered an operating room. The columns still show scars from cannon and bullets, and initials carved by Union soldiers.",
+   "sources": [
+    "eoa-bank"
+   ],
+   "prompt": "Where do you go as the fighting continues?",
+   "choices": [
+    {
+     "label": "Stay near the bank and listen for news of the river",
+     "next": "s3"
+    },
+    {
+     "label": "Go back toward the houses that are still standing",
+     "next": "s_house"
+    }
+   ]
+  },
+  "s2b": {
+   "title": "The House Called Burleson",
+   "when": "October 1864",
+   "image": "house",
+   "stop": 2,
+   "text": [
+    "The brick house on Sycamore Street sits near the river. During the war it has been used as a command post. You stay outside. You do not repeat stories that famous generals slept here.",
+    "From this ground the river is close."
+   ],
+   "fact": "The National Register nomination says the house, known in wartime records as the Burleson house, served more than once as a command post for Federal and Confederate forces that occupied Decatur between 1862 and 1865. Legends that Sherman, Grant, or Albert Sidney Johnston occupied it cannot be substantiated.",
+   "sources": [
+    "nr-rhea"
+   ],
+   "prompt": "The army is still outside the town. Where do you go?",
+   "choices": [
+    {
+     "label": "Go to the Old State Bank",
+     "next": "s2a"
+    },
+    {
+     "label": "Wait and see whether the river crossing holds",
+     "next": "s3"
+    }
+   ]
+  },
+  "s_house": {
+   "title": "A House from 1829",
+   "when": "October 1864",
+   "image": "house",
+   "stop": 3,
+   "text": [
+    "The Dancy house, later called the Dancy-Polk House, was built in 1829. The city tour says Union forces used the site as headquarters. You look from a distance. The house is not yours to enter.",
+    "Around it, the town is under fire."
+   ],
+   "fact": "The National Register nomination says the Dancy-Polk House was built in 1829 and is one of two early homes in Decatur to survive the Civil War. The city tour says Union forces commandeered the site for headquarters.",
+   "sources": [
+    "nr-dancy",
+    "old-decatur"
+   ],
+   "prompt": "What do you do next?",
+   "choices": [
+    {
+     "label": "Go toward the river defenses",
+     "next": "s3"
+    },
+    {
+     "label": "Stay outside and wait for news from the river",
+     "next": "s3"
+    }
+   ]
+  },
+  "s3": {
+   "title": "The Garrison Holds",
+   "when": "October 27–29, 1864",
+   "image": "river",
+   "stop": 8,
+   "text": [
+    "For several days the Union garrison holds the town. Fog covers the ground on one of those mornings. You hear that Black soldiers of the 14th United States Colored Troops have driven back Confederate guns. You do not put words in their mouths.",
+    "Hood's army is short of food and shoes. Gunboats are on the river."
+   ],
+   "fact": "The Encyclopedia of Alabama says Brigadier General Robert S. Granger held Decatur with about 3,000 men against Hood's army of about 23,000. The 14th United States Colored Troops, led by Colonel Thomas J. Morgan, drove back Confederate artillerymen and disabled two guns. Two U.S. Navy gunboats arrived. Confederate casualties were 450; U.S. losses were 155.",
+   "sources": [
+    "eoa-battle"
+   ],
+   "prompt": "On October 29 the Confederate army begins to leave. What do you do?",
+   "choices": [
+    {
+     "label": "Watch the army move west, away from this crossing",
+     "next": "e_west"
+    },
+    {
+     "label": "Walk back through town and count the buildings still standing",
+     "next": "e_stand"
+    }
+   ]
+  },
+  "c1_a": {
+   "title": "The Landing",
+   "when": "1837",
+   "image": "river",
+   "stop": 1,
+   "text": [
+    "You are Cal Reed, a fictional young person in Decatur. You are at the river landing. You are not one of the Cherokee who were forced through this town, and you do not speak for them."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Look at the river",
+     "next": "c1_b0"
+    },
+    {
+     "label": "Read only what the marker says",
+     "next": "c1_b1"
+    }
+   ]
+  },
+  "c1_b0": {
+   "title": "Boats and the Shoals",
+   "when": "1837",
+   "image": "river",
+   "stop": 1,
+   "text": [
+    "Steamboats can reach this landing. Downstream, the Muscle Shoals make the river hard to pass. That is why a railroad was built west from here."
+   ],
+   "choices": [
+    {
+     "label": "Remember the landing",
+     "next": "c1_end"
+    },
+    {
+     "label": "Walk toward town",
+     "next": "c1_end"
+    }
+   ]
+  },
+  "c1_b1": {
+   "title": "A Number, Not a Story You Invent",
+   "when": "1837",
+   "image": "river",
+   "stop": 1,
+   "text": [
+    "The National Park Service says 2,300 Cherokee passed through in 1837 and 1838. You do not add names or speeches the record does not give."
+   ],
+   "choices": [
+    {
+     "label": "Leave the number as it stands",
+     "next": "c1_end"
+    },
+    {
+     "label": "Step back from the water",
+     "next": "c1_end"
+    }
+   ]
+  },
+  "c2_a": {
+   "title": "The Brick House by the River",
+   "when": "1860s",
+   "image": "house",
+   "stop": 2,
+   "text": [
+    "You are Cal Reed, outside a brick house on Sycamore Street. It is a private home. You stay on the public side of the fence."
+   ],
+   "prompt": "What do you look at?",
+   "choices": [
+    {
+     "label": "The iron fence",
+     "next": "c2_b0"
+    },
+    {
+     "label": "The river side of the lot",
+     "next": "c2_b1"
+    }
+   ]
+  },
+  "c2_b0": {
+   "title": "A Fence Older than the War Stories",
+   "when": "1860s",
+   "image": "house",
+   "stop": 2,
+   "text": [
+    "The National Register nomination describes a mid-19th-century cast-iron fence. You look. You do not open the gate."
+   ],
+   "choices": [
+    {
+     "label": "Stay on the sidewalk",
+     "next": "c2_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c2_end"
+    }
+   ]
+  },
+  "c2_b1": {
+   "title": "A Command Post",
+   "when": "1860s",
+   "image": "house",
+   "stop": 2,
+   "text": [
+    "During the war this house was called the Burleson house and was used as a command post. Stories that famous generals slept here are not proven. You do not repeat them as fact."
+   ],
+   "choices": [
+    {
+     "label": "Keep the legend separate",
+     "next": "c2_end"
+    },
+    {
+     "label": "Head toward Bank Street",
+     "next": "c2_end"
+    }
+   ]
+  },
+  "c3_a": {
+   "title": "The Oldest House",
+   "when": "1829",
+   "image": "house",
+   "stop": 3,
+   "text": [
+    "You are Cal Reed near Railroad Street. The Dancy-Polk House was built in 1829. It is private. You look from the public way."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Look at the portico",
+     "next": "c3_b0"
+    },
+    {
+     "label": "Think of the railroad hotel",
+     "next": "c3_b1"
+    }
+   ]
+  },
+  "c3_b0": {
+   "title": "Columns from the Street",
+   "when": "1829",
+   "image": "house",
+   "stop": 3,
+   "text": [
+    "The house is older than the bank and older than the depot. You do not go onto the porch."
+   ],
+   "choices": [
+    {
+     "label": "Count what you can see",
+     "next": "c3_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c3_end"
+    }
+   ]
+  },
+  "c3_b1": {
+   "title": "A Later Use",
+   "when": "1829",
+   "image": "house",
+   "stop": 3,
+   "text": [
+    "The city tour says the house later served as the Polk Hotel for railroad travelers. That is a later chapter of the same building."
+   ],
+   "choices": [
+    {
+     "label": "Remember both uses",
+     "next": "c3_end"
+    },
+    {
+     "label": "Turn toward the depot",
+     "next": "c3_end"
+    }
+   ]
+  },
+  "c4_a": {
+   "title": "Five Columns",
+   "when": "1833",
+   "image": "bank",
+   "stop": 4,
+   "text": [
+    "You are Cal Reed in front of the Old State Bank. The columns are stone. The building is closed for repairs. You stay outside."
+   ],
+   "prompt": "What do you notice?",
+   "choices": [
+    {
+     "label": "The five columns",
+     "next": "c4_b0"
+    },
+    {
+     "label": "Who built it",
+     "next": "c4_b1"
+    }
+   ]
+  },
+  "c4_b0": {
+   "title": "Stone from Trinity",
+   "when": "1833",
+   "image": "bank",
+   "stop": 4,
+   "text": [
+    "The Encyclopedia of Alabama says the stone came from nearby Trinity and that each column weighs about one hundred tons. You look up. You do not climb the steps if they are closed."
+   ],
+   "choices": [
+    {
+     "label": "Look for marks on the stone",
+     "next": "c4_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c4_end"
+    }
+   ]
+  },
+  "c4_b1": {
+   "title": "Enslaved Labor",
+   "when": "1833",
+   "image": "bank",
+   "stop": 4,
+   "text": [
+    "The encyclopedia says most of the construction was done by enslaved workers from James Fennell's plantation. You do not invent their names."
+   ],
+   "choices": [
+    {
+     "label": "Hold that fact",
+     "next": "c4_end"
+    },
+    {
+     "label": "Step back",
+     "next": "c4_end"
+    }
+   ]
+  },
+  "c5_a": {
+   "title": "Rails in the Pavement",
+   "when": "A later downtown",
+   "image": "street",
+   "stop": 5,
+   "text": [
+    "You are Cal Reed on Bank Street. The buildings are mostly from after the fires. You stay on the sidewalk."
+   ],
+   "prompt": "What do you look for?",
+   "choices": [
+    {
+     "label": "The old trolley line",
+     "next": "c5_b0"
+    },
+    {
+     "label": "The shop fronts",
+     "next": "c5_b1"
+    }
+   ]
+  },
+  "c5_b0": {
+   "title": "Bricks and Rails",
+   "when": "A later downtown",
+   "image": "street",
+   "stop": 5,
+   "text": [
+    "The city tour says remnants of bricks and rails remain where trolleys once ran between Old Decatur and Albany."
+   ],
+   "choices": [
+    {
+     "label": "Look down, then walk on",
+     "next": "c5_end"
+    },
+    {
+     "label": "Cross only at the corner",
+     "next": "c5_end"
+    }
+   ]
+  },
+  "c5_b1": {
+   "title": "After the Fires",
+   "when": "A later downtown",
+   "image": "street",
+   "stop": 5,
+   "text": [
+    "Earlier buildings burned. What you see is the later street, not the town of 1833."
+   ],
+   "choices": [
+    {
+     "label": "Keep the dates straight",
+     "next": "c5_end"
+    },
+    {
+     "label": "Continue",
+     "next": "c5_end"
+    }
+   ]
+  },
+  "c6_a": {
+   "title": "The Library of 1904",
+   "when": "1904",
+   "image": "library",
+   "stop": 6,
+   "text": [
+    "You are Cal Reed at the old Carnegie library on Church Street. It is an arts center now. If it is open, you may go in. If not, you look at the building."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Read the date",
+     "next": "c6_b0"
+    },
+    {
+     "label": "Look at the later use",
+     "next": "c6_b1"
+    }
+   ]
+  },
+  "c6_b0": {
+   "title": "A Gift for a Library",
+   "when": "1904",
+   "image": "library",
+   "stop": 6,
+   "text": [
+    "The building opened in 1904 as Decatur's Carnegie library and served that purpose until 1973."
+   ],
+   "choices": [
+    {
+     "label": "Remember the years",
+     "next": "c6_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c6_end"
+    }
+   ]
+  },
+  "c6_b1": {
+   "title": "Galleries, Not Stacks",
+   "when": "1904",
+   "image": "library",
+   "stop": 6,
+   "text": [
+    "The arts center opened in 2003. The library years and the gallery years are both part of the building."
+   ],
+   "choices": [
+    {
+     "label": "Note the change",
+     "next": "c6_end"
+    },
+    {
+     "label": "Head back toward the tracks",
+     "next": "c6_end"
+    }
+   ]
+  },
+  "c7_a": {
+   "title": "Union Depot",
+   "when": "1905",
+   "image": "depot",
+   "stop": 7,
+   "text": [
+    "You are Cal Reed at the 1905 depot. Trains still pass. You stay off the tracks."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Look at the long building",
+     "next": "c7_b0"
+    },
+    {
+     "label": "Think of the older railroad",
+     "next": "c7_b1"
+    }
+   ]
+  },
+  "c7_b0": {
+   "title": "Two Railroads, One Station",
+   "when": "1905",
+   "image": "depot",
+   "stop": 7,
+   "text": [
+    "Southern Railway and the Louisville & Nashville both used this depot. That is why it was called Union Depot."
+   ],
+   "choices": [
+    {
+     "label": "Stay behind the platform line",
+     "next": "c7_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c7_end"
+    }
+   ]
+  },
+  "c7_b1": {
+   "title": "Before This Building",
+   "when": "1905",
+   "image": "depot",
+   "stop": 7,
+   "text": [
+    "The Tuscumbia, Courtland and Decatur Railroad reached this town in the 1830s, long before this depot was built."
+   ],
+   "choices": [
+    {
+     "label": "Keep the dates in order",
+     "next": "c7_end"
+    },
+    {
+     "label": "Turn toward the river",
+     "next": "c7_end"
+    }
+   ]
+  },
+  "c8_a": {
+   "title": "Four Days in October",
+   "when": "October 1864",
+   "image": "river",
+   "stop": 8,
+   "text": [
+    "You are Cal Reed at the river. The battlefield is gone under the city. You are a fictional witness, not a soldier."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Look across the water",
+     "next": "c8_b0"
+    },
+    {
+     "label": "Remember who fought",
+     "next": "c8_b1"
+    }
+   ]
+  },
+  "c8_b0": {
+   "title": "The Crossing Hood Wanted",
+   "when": "October 1864",
+   "image": "river",
+   "stop": 8,
+   "text": [
+    "Hood wanted to cross here. Granger's garrison held the town. Hood left on October 29 and crossed farther west."
+   ],
+   "choices": [
+    {
+     "label": "Remember the four days",
+     "next": "c8_end"
+    },
+    {
+     "label": "Step back from the tracks",
+     "next": "c8_end"
+    }
+   ]
+  },
+  "c8_b1": {
+   "title": "The 14th United States Colored Troops",
+   "when": "October 1864",
+   "image": "river",
+   "stop": 8,
+   "text": [
+    "The encyclopedia says the 14th U.S. Colored Troops drove back Confederate artillerymen and disabled two guns. You do not invent their words."
+   ],
+   "choices": [
+    {
+     "label": "Keep their part in the account",
+     "next": "c8_end"
+    },
+    {
+     "label": "Walk back into town",
+     "next": "c8_end"
+    }
+   ]
+  },
+  "c9_a": {
+   "title": "A Courthouse That Is Gone",
+   "when": "1933",
+   "image": "court",
+   "stop": 9,
+   "text": [
+    "You are Cal Reed at the present Morgan County Courthouse. The 1933 trials were held in the courthouse that stood here before 1976. You do not invent testimony."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Read the dates",
+     "next": "c9_b0"
+    },
+    {
+     "label": "Remember the judge's ruling",
+     "next": "c9_b1"
+    }
+   ]
+  },
+  "c9_b0": {
+   "title": "Retrials, Not the First Trials",
+   "when": "1933",
+   "image": "court",
+   "stop": 9,
+   "text": [
+    "The first Scottsboro trials were in 1931 in Scottsboro. Haywood Patterson's Decatur retrial began on March 27, 1933."
+   ],
+   "choices": [
+    {
+     "label": "Keep the towns separate",
+     "next": "c9_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c9_end"
+    }
+   ]
+  },
+  "c9_b1": {
+   "title": "A Verdict Set Aside",
+   "when": "1933",
+   "image": "court",
+   "stop": 9,
+   "text": [
+    "On June 22, 1933, Judge James Horton set aside Patterson's conviction and granted a new trial. Later trials followed under another judge."
+   ],
+   "choices": [
+    {
+     "label": "Leave the record as written",
+     "next": "c9_end"
+    },
+    {
+     "label": "Step away",
+     "next": "c9_end"
+    }
+   ]
+  },
+  "c10_a": {
+   "title": "A Park for a New Town",
+   "when": "1887",
+   "image": "park",
+   "stop": 10,
+   "text": [
+    "You are Cal Reed in Delano Park, planned in 1887 for New Decatur. The rose garden is a public place."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Walk the garden paths",
+     "next": "c10_b0"
+    },
+    {
+     "label": "Look at the stone work",
+     "next": "c10_b1"
+    }
+   ]
+  },
+  "c10_b0": {
+   "title": "Barrett's Plan",
+   "when": "1887",
+   "image": "park",
+   "stop": 10,
+   "text": [
+    "Nathan Franklin Barrett planned New Decatur, and this park was the center of that plan."
+   ],
+   "choices": [
+    {
+     "label": "Stay on the path",
+     "next": "c10_end"
+    },
+    {
+     "label": "Sit a moment",
+     "next": "c10_end"
+    }
+   ]
+  },
+  "c10_b1": {
+   "title": "A 1930s Addition",
+   "when": "1887",
+   "image": "park",
+   "stop": 10,
+   "text": [
+    "The Albany tour says Carolyn Cortner Smith designed stone structures here in the 1930s."
+   ],
+   "choices": [
+    {
+     "label": "Note the later stone",
+     "next": "c10_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c10_end"
+    }
+   ]
+  },
+  "c11_a": {
+   "title": "Two Towns, One Street",
+   "when": "1927",
+   "image": "street",
+   "stop": 11,
+   "text": [
+    "You are Cal Reed on Second Avenue, the old commercial street of Albany. The towns merged in 1927."
+   ],
+   "prompt": "What do you notice?",
+   "choices": [
+    {
+     "label": "The shop buildings",
+     "next": "c11_b0"
+    },
+    {
+     "label": "The old town line",
+     "next": "c11_b1"
+    }
+   ]
+  },
+  "c11_b0": {
+   "title": "Stores with Rooms Above",
+   "when": "1927",
+   "image": "street",
+   "stop": 11,
+   "text": [
+    "The Albany tour says many original buildings held hotels and stores, with living quarters above."
+   ],
+   "choices": [
+    {
+     "label": "Look up at the windows",
+     "next": "c11_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c11_end"
+    }
+   ]
+  },
+  "c11_b1": {
+   "title": "Lee Street",
+   "when": "1927",
+   "image": "street",
+   "stop": 11,
+   "text": [
+    "Decatur and Albany were separate towns, divided by Lee Street, until the legislature joined them."
+   ],
+   "choices": [
+    {
+     "label": "Remember the merger",
+     "next": "c11_end"
+    },
+    {
+     "label": "Turn toward the theatre",
+     "next": "c11_end"
+    }
+   ]
+  },
+  "c12_a": {
+   "title": "From Stable to Stage",
+   "when": "1919",
+   "image": "theatre",
+   "stop": 12,
+   "text": [
+    "You are Cal Reed outside the Princess Theatre. The building began as a stable in 1887."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Look at the marquee",
+     "next": "c12_b0"
+    },
+    {
+     "label": "Remember 1919",
+     "next": "c12_b1"
+    }
+   ]
+  },
+  "c12_b0": {
+   "title": "Neon and a Later Style",
+   "when": "1919",
+   "image": "theatre",
+   "stop": 12,
+   "text": [
+    "The city tour says a 1941 facelift gave the theatre its Art Deco look and a neon marquee."
+   ],
+   "choices": [
+    {
+     "label": "Read the name",
+     "next": "c12_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c12_end"
+    }
+   ]
+  },
+  "c12_b1": {
+   "title": "Pictures and Vaudeville",
+   "when": "1919",
+   "image": "theatre",
+   "stop": 12,
+   "text": [
+    "The building became a theatre in 1919, for silent films and vaudeville. The city bought it in 1978."
+   ],
+   "choices": [
+    {
+     "label": "Keep the years",
+     "next": "c12_end"
+    },
+    {
+     "label": "Step back",
+     "next": "c12_end"
+    }
+   ]
+  },
+  "c13_a": {
+   "title": "A Wave Pool Inland",
+   "when": "1970",
+   "image": "park",
+   "stop": 13,
+   "text": [
+    "You are Cal Reed at Point Mallard, a drive from downtown. The water park is seasonal. You follow the posted rules."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Look for the wave pool",
+     "next": "c13_b0"
+    },
+    {
+     "label": "Think of the land",
+     "next": "c13_b1"
+    }
+   ]
+  },
+  "c13_b0": {
+   "title": "August 1970",
+   "when": "1970",
+   "image": "park",
+   "stop": 13,
+   "text": [
+    "The water park opened in August 1970. Designing Decatur says it opened a year after the first U.S. wave pool, in Tempe, Arizona."
+   ],
+   "choices": [
+    {
+     "label": "Do not claim it was the first",
+     "next": "c13_end"
+    },
+    {
+     "label": "Walk the park road",
+     "next": "c13_end"
+    }
+   ]
+  },
+  "c13_b1": {
+   "title": "TVA Ground",
+   "when": "1970",
+   "image": "park",
+   "stop": 13,
+   "text": [
+    "The Decatur Daily says the park was built on land the Tennessee Valley Authority had held."
+   ],
+   "choices": [
+    {
+     "label": "Remember the river is nearby",
+     "next": "c13_end"
+    },
+    {
+     "label": "Head back",
+     "next": "c13_end"
+    }
+   ]
+  },
+  "c14_a": {
+   "title": "A Refuge on the Reservoir",
+   "when": "1938",
+   "image": "refuge",
+   "stop": 14,
+   "text": [
+    "You are Cal Reed at Wheeler National Wildlife Refuge. Birds use this ground. You stay on open roads and trails."
+   ],
+   "prompt": "What do you do?",
+   "choices": [
+    {
+     "label": "Watch the water",
+     "next": "c14_b0"
+    },
+    {
+     "label": "Look for cranes in season",
+     "next": "c14_b1"
+    }
+   ]
+  },
+  "c14_b0": {
+   "title": "A 1938 Refuge",
+   "when": "1938",
+   "image": "refuge",
+   "stop": 14,
+   "text": [
+    "President Roosevelt established the refuge on July 7, 1938. It was the first refuge placed on a hydroelectric reservoir."
+   ],
+   "choices": [
+    {
+     "label": "Keep your voice down",
+     "next": "c14_end"
+    },
+    {
+     "label": "Walk on",
+     "next": "c14_end"
+    }
+   ]
+  },
+  "c14_b1": {
+   "title": "Winter Birds",
+   "when": "1938",
+   "image": "refuge",
+   "stop": 14,
+   "text": [
+    "The Fish and Wildlife Service says sandhill cranes and a small number of whooping cranes use the refuge. You watch. You do not approach a bird."
+   ],
+   "choices": [
+    {
+     "label": "Leave the birds undisturbed",
+     "next": "c14_end"
+    },
+    {
+     "label": "Turn back toward town",
+     "next": "c14_end"
+    }
+   ]
+  }
+ },
+ "endings": {
+  "e_west": {
+   "title": "Ending: The Crossing Fails",
+   "image": "river",
+   "text": [
+    "Hood's army leaves Decatur and moves west. The river here stays in Union hands. You are a fictional witness. The four days were real."
+   ],
+   "history": [
+    "The Encyclopedia of Alabama says Hood withdrew on October 29, 1864, and crossed the Tennessee River farther west at Tuscumbia, where Muscle Shoals kept federal gunboats farther off. The delay at Decatur contributed to his failure to retake Nashville. The American Battlefield Trust says the Decatur battlefield has lost its integrity: the ground is now the city."
+   ],
+   "sources": [
+    "eoa-battle",
+    "abt-al"
+   ]
+  },
+  "e_stand": {
+   "title": "Ending: What the Sources Say Survived",
+   "image": "bank",
+   "text": [
+    "You walk the streets. Most of the town has been torn down for Union barracks and forts. A few buildings remain. The sources do not agree on the count, so you keep both numbers."
+   ],
+   "history": [
+    "The Encyclopedia of Alabama's Decatur article says all but three buildings were dismantled by federal forces. The same encyclopedia's Old State Bank article says the bank was one of only three buildings that survived. The city's Old Decatur tour says only four buildings were left standing. The National Register nomination for the Rhea-McEntire House says it was one of three. The game does not pick a single count."
+   ],
+   "sources": [
+    "eoa-decatur",
+    "eoa-bank",
+    "old-decatur",
+    "nr-rhea"
+   ]
+  },
+  "c1_end": {
+   "title": "Memory saved: a smooth river stone",
+   "image": "river",
+   "chapter": 1,
+   "text": [
+    "You add a memory to the book you carry on the walk: a smooth river stone."
+   ],
+   "history": [
+    "The National Park Service lists this park at 100 Market Street NE as a historic site on the Trail of Tears National Historic Trail. The city of Decatur's Old Decatur tour says the settlement was first called Rhodes Ferry Landing, after Dr. Henry W. Rhodes, who operated the ferry across the Tennessee River, and that the city was renamed Decatur in 1821 for Commodore Stephen Decatur and incorporated in 1826. The Encyclopedia of Alabama dates the name to June 16, 1820, and the incorporation to 1826. The Park Service writes that 2,300 Cherokee passed through Decatur in 1837 and 1838, arriving on steamboats and flatboats, then boarding train cars for Tuscumbia Landing, the only railway used in Indian removal. The park page, updated May 12, 2026, says the site is currently closed. Check with the city before you go."
+   ],
+   "sources": [
+    "nps-rhodes",
+    "old-decatur",
+    "eoa-decatur",
+    "nps-tcd"
+   ]
+  },
+  "c2_end": {
+   "title": "Memory saved: a sketch of an iron fence",
+   "image": "house",
+   "chapter": 2,
+   "text": [
+    "You add a memory to the book you carry on the walk: a sketch of an iron fence."
+   ],
+   "history": [
+    "The National Register nomination describes a two-story brick house facing Sycamore Street, about a hundred yards south of the Tennessee River, with a mid-19th-century cast-iron fence. It was built for merchant John S. Rhea. During the Civil War it was known as the Burleson house and served more than once as a command post for Federal and Confederate forces that occupied Decatur between 1862 and 1865. The nomination says legends that Sherman, Grant, or Albert Sidney Johnston stayed here cannot be substantiated. It calls the house one of three buildings that survived the Civil War destruction of Decatur. The Historic American Buildings Survey dates initial construction to 1832; the National Register lists 1836. The house is private. Please view it from the street."
+   ],
+   "sources": [
+    "nr-rhea",
+    "habs-rhea"
+   ]
+  },
+  "c3_end": {
+   "title": "Memory saved: a chip of old brick",
+   "image": "house",
+   "chapter": 3,
+   "text": [
+    "You add a memory to the book you carry on the walk: a chip of old brick."
+   ],
+   "history": [
+    "The National Register nomination lists this house at 901 Railroad Street NW, built in 1829 for Colonel Francis Dancy, and calls it the oldest remaining structure in Decatur and one of two early homes to survive the Civil War. The city tour says it was later the Polk Hotel, a stop for railroad travelers, and that Union forces used the site as headquarters. The house is private. The city tour says it can be seen from the west end of the Old State Bank parking lot, and from a pedestrian bridge over the railroad tracks."
+   ],
+   "sources": [
+    "nr-dancy",
+    "old-decatur"
+   ]
+  },
+  "c4_end": {
+   "title": "Memory saved: a rubbing of a column base",
+   "image": "bank",
+   "chapter": 4,
+   "text": [
+    "You add a memory to the book you carry on the walk: a rubbing of a column base."
+   ],
+   "history": [
+    "The National Register listing and the city tour place the Old State Bank at 925 Bank Street NE. The Encyclopedia of Alabama gives 952 Bank Street NE. The branch of the Bank of the State of Alabama opened here on July 29, 1833. The Encyclopedia of Alabama says the building is believed to be the oldest surviving bank building in Alabama, with five stone columns, and that most of the construction was done by enslaved workers from the plantation of James Fennell. It served as a Union field hospital, storehouse, and headquarters. The encyclopedia says it was one of only three buildings that survived the war; the city tour says four. It was listed on the National Register in 1972 and opened as a museum in 1984. The city says the museum is closed for structural renovations, with no completion date announced."
+   ],
+   "sources": [
+    "eoa-bank",
+    "old-decatur",
+    "nr-bank",
+    "city-bank"
+   ]
+  },
+  "c5_end": {
+   "title": "Memory saved: a worn paving brick",
+   "image": "street",
+   "chapter": 5,
+   "text": [
+    "You add a memory to the book you carry on the walk: a worn paving brick."
+   ],
+   "history": [
+    "The city of Decatur's Old Decatur tour describes Historic Bank Street as mostly late-19th and early-20th-century buildings, rebuilt after fires that destroyed earlier downtown buildings. The tour asks visitors to notice remnants of bricks and rails down the center of the street, where trolleys once connected the downtowns of Old Decatur and Albany. Buildings on this street are privately owned unless a sign says otherwise."
+   ],
+   "sources": [
+    "old-decatur"
+   ]
+  },
+  "c6_end": {
+   "title": "Memory saved: a library card stub",
+   "image": "library",
+   "chapter": 6,
+   "text": [
+    "You add a memory to the book you carry on the walk: a library card stub."
+   ],
+   "history": [
+    "The Encyclopedia of Alabama says the Carnegie Library of Decatur opened in 1904, cost $8,500, and served as the city's public library until 1973. It was later a children's library and then a youth center for First Baptist Church. After renovation, the Carnegie Visual Arts Center opened on April 11, 2003, in the Bank Street-Old Decatur Historic District. The city tour says the center is open to the public at no charge. Hours change; check before you visit."
+   ],
+   "sources": [
+    "eoa-carnegie",
+    "old-decatur"
+   ]
+  },
+  "c7_end": {
+   "title": "Memory saved: a paper timetable",
+   "image": "depot",
+   "chapter": 7,
+   "text": [
+    "You add a memory to the book you carry on the walk: a paper timetable."
+   ],
+   "history": [
+    "The Encyclopedia of Alabama says the Southern Railway built this depot in 1905, most likely designed or overseen by Frank Pierce Milburn, and that it was called Union Depot because both the Southern Railway and the Louisville & Nashville used it. Passenger service lasted until 1979, when Amtrak ended the Floridian. The building was listed on the National Register in 1980, renovated, and dedicated as a museum on March 26, 2016. The city tour notes that Decatur's railroad history reaches back to the 1830s and the Tuscumbia, Courtland and Decatur Railroad. The encyclopedia lists the museum at 701 Railroad Street NW, with free admission."
+   ],
+   "sources": [
+    "eoa-depot",
+    "old-decatur",
+    "nr-depot"
+   ]
+  },
+  "c8_end": {
+   "title": "Memory saved: a pebble from the riverbank",
+   "image": "river",
+   "chapter": 8,
+   "text": [
+    "You add a memory to the book you carry on the walk: a pebble from the riverbank."
+   ],
+   "history": [
+    "The Encyclopedia of Alabama dates the Battle of Decatur to October 26–29, 1864. Confederate general John Bell Hood tried to cross the Tennessee River here during the Franklin-Nashville Campaign. Brigadier General Robert S. Granger held the town with about 3,000 men against Hood's army, which the encyclopedia puts at 23,000. The 14th United States Colored Troops, led by Colonel Thomas J. Morgan, drove back Confederate artillerymen and disabled two guns. Two U.S. Navy gunboats arrived. Hood withdrew on October 29 and crossed farther west at Tuscumbia. The encyclopedia gives Confederate casualties as 450 and U.S. losses as 155, and says the delay contributed to Hood's failure to retake Nashville. The American Battlefield Trust classifies the Decatur battlefield as having lost its integrity: the fighting ground is now city streets. This pin is the river crossing, not a surviving fort."
+   ],
+   "sources": [
+    "eoa-battle",
+    "abt-tour",
+    "abt-al"
+   ]
+  },
+  "c9_end": {
+   "title": "Memory saved: a blank note card",
+   "image": "court",
+   "chapter": 9,
+   "text": [
+    "You add a memory to the book you carry on the walk: a blank note card."
+   ],
+   "history": [
+    "The present courthouse at 302 Lee Street NE was built in 1975–1976. The city's Designing Decatur booklet says the previous courthouse, built in 1928, was demolished in 1976, and that the Scottsboro Boys retrial was held in that earlier building. The Famous Trials chronology says Haywood Patterson's second trial began in Decatur on March 27, 1933, before Judge James Horton, after the U.S. Supreme Court in Powell v. Alabama ordered new trials. A jury convicted Patterson on April 9, 1933. On June 22, 1933, Horton set the conviction aside and granted a new trial. Later trials were held under Judge William Callahan. In 1935 the Supreme Court overturned convictions because African Americans had been excluded from the juries. The first trials, in 1931, were in Scottsboro, not Decatur. The county said the courthouse would close for renovations starting February 16, 2026."
+   ],
+   "sources": [
+    "designing",
+    "sb-chron",
+    "courthouse-close",
+    "alacourt"
+   ]
+  },
+  "c10_end": {
+   "title": "Memory saved: a rose petal",
+   "image": "park",
+   "chapter": 10,
+   "text": [
+    "You add a memory to the book you carry on the walk: a rose petal."
+   ],
+   "history": [
+    "The city's Albany tour says the Decatur Land Improvement and Furnace Company hired landscape architect Nathan Franklin Barrett to plan New Decatur, and that this park was created in 1887 as the center of that plan. Stone structures from the 1930s were designed by Carolyn Cortner Smith, described as Alabama's first woman architect. The park was later named for Franklin Delano Roosevelt. The tour says the garden was rebuilt in the early 2000s. New Decatur was renamed Albany in 1916. The Encyclopedia of Alabama says the legislature merged Albany and Decatur in 1927."
+   ],
+   "sources": [
+    "albany",
+    "eoa-decatur"
+   ]
+  },
+  "c11_end": {
+   "title": "Memory saved: a shop receipt",
+   "image": "street",
+   "chapter": 11,
+   "text": [
+    "You add a memory to the book you carry on the walk: a shop receipt."
+   ],
+   "history": [
+    "The Albany tour says New Decatur's main commercial street was 2nd Avenue, and that Decatur and Albany were separate towns, divided by Lee Street, until the legislature merged them in 1927. The united city then had a population of between 7,000 and 8,000. The tour says Second Avenue remains a retail street of shops and restaurants, and that many original buildings housed hotels and stores with living quarters above. The Encyclopedia of Alabama says New Decatur was promoted from 1886 by the Decatur Land, Improvement, and Furnace Company, and that residents voted in September 1916 to change the name to Albany."
+   ],
+   "sources": [
+    "albany",
+    "eoa-decatur"
+   ]
+  },
+  "c12_end": {
+   "title": "Memory saved: a ticket stub",
+   "image": "theatre",
+   "chapter": 12,
+   "text": [
+    "You add a memory to the book you carry on the walk: a ticket stub."
+   ],
+   "history": [
+    "The Princess Theatre's own site gives the address as 112 Second Avenue NE. The city of Decatur says the building was built in 1887 as a horse stable for the Casa Grande Hotel and became a theatre in 1919. The city's Albany tour says it opened as a silent-film and vaudeville house, received an Art Deco look in a 1941 facelift, and has a marquee with more than 3,000 feet of neon tubing. The city bought the closed movie house in 1978. After renovation it reopened in 1983 as a performing-arts center. The Encyclopedia of Alabama also dates the theatre conversion to 1919."
+   ],
+   "sources": [
+    "princess",
+    "city-princess",
+    "albany",
+    "eoa-decatur"
+   ]
+  },
+  "c13_end": {
+   "title": "Memory saved: a paper park map",
+   "image": "park",
+   "chapter": 13,
+   "text": [
+    "You add a memory to the book you carry on the walk: a paper park map."
+   ],
+   "history": [
+    "The Encyclopedia of Alabama calls Point Mallard one of Alabama's largest recreational facilities and says the park includes the J. Gilmer Blackburn Aquatic Center. Designing Decatur says former mayor J. Gilmer Blackburn wanted a wave pool after seeing wave-making pools in Germany, that the Point Mallard Authority formed in 1967, and that the wave pool opened in August 1970, a year after the first U.S. wave pool opened in Tempe, Arizona. The Decatur Daily says the water park opened to the public on August 8, 1970, on land the Tennessee Valley Authority had held. The park hosts the Alabama Jubilee Hot Air Balloon Classic. This stop is a drive from downtown."
+   ],
+   "sources": [
+    "eoa-decatur",
+    "designing",
+    "daily-mallard",
+    "parks-mallard"
+   ]
+  },
+  "c14_end": {
+   "title": "Memory saved: a feather found on the path",
+   "image": "refuge",
+   "chapter": 14,
+   "text": [
+    "You add a memory to the book you carry on the walk: a feather found on the path."
+   ],
+   "history": [
+    "The U.S. Fish and Wildlife Service says President Franklin D. Roosevelt established Wheeler National Wildlife Refuge on July 7, 1938, as a refuge and breeding ground for migratory birds. It was the first refuge placed on a hydroelectric reservoir. The refuge covers about 35,000 acres and supports more than 295 bird species, including sandhill cranes and a small number of whooping cranes. The visitor center is at 3121 Visitor Center Road, Decatur. A Fish and Wildlife Service winter birding guide gives the visitor-center coordinates as 34.5480, -86.9505. Hours change with the season. This stop is a drive from downtown."
+   ],
+   "sources": [
+    "fws-about",
+    "fws-refuge",
+    "fws-birds",
+    "eo-7926"
+   ]
+  }
+ },
+ "chapters": {
+  "1": {
+   "title": "The Landing",
+   "start": "c1_a",
+   "keepsake": "a smooth river stone",
+   "steps": 2,
+   "depotScene": "s1"
+  },
+  "2": {
+   "title": "The Brick House by the River",
+   "start": "c2_a",
+   "keepsake": "a sketch of an iron fence",
+   "steps": 2,
+   "depotScene": "s2b"
+  },
+  "3": {
+   "title": "The Oldest House",
+   "start": "c3_a",
+   "keepsake": "a chip of old brick",
+   "steps": 2,
+   "depotScene": "s_house"
+  },
+  "4": {
+   "title": "Five Columns",
+   "start": "c4_a",
+   "keepsake": "a rubbing of a column base",
+   "steps": 2,
+   "depotScene": "s2a"
+  },
+  "5": {
+   "title": "Rails in the Pavement",
+   "start": "c5_a",
+   "keepsake": "a worn paving brick",
+   "steps": 2
+  },
+  "6": {
+   "title": "The Library of 1904",
+   "start": "c6_a",
+   "keepsake": "a library card stub",
+   "steps": 2
+  },
+  "7": {
+   "title": "Union Depot",
+   "start": "c7_a",
+   "keepsake": "a paper timetable",
+   "steps": 2
+  },
+  "8": {
+   "title": "Four Days in October",
+   "start": "c8_a",
+   "keepsake": "a pebble from the riverbank",
+   "steps": 2,
+   "depotScene": "s3"
+  },
+  "9": {
+   "title": "A Courthouse That Is Gone",
+   "start": "c9_a",
+   "keepsake": "a blank note card",
+   "steps": 2
+  },
+  "10": {
+   "title": "A Park for a New Town",
+   "start": "c10_a",
+   "keepsake": "a rose petal",
+   "steps": 2
+  },
+  "11": {
+   "title": "Two Towns, One Street",
+   "start": "c11_a",
+   "keepsake": "a shop receipt",
+   "steps": 2
+  },
+  "12": {
+   "title": "From Stable to Stage",
+   "start": "c12_a",
+   "keepsake": "a ticket stub",
+   "steps": 2
+  },
+  "13": {
+   "title": "A Wave Pool Inland",
+   "start": "c13_a",
+   "keepsake": "a paper park map",
+   "steps": 2
+  },
+  "14": {
+   "title": "A Refuge on the Reservoir",
+   "start": "c14_a",
+   "keepsake": "a feather found on the path",
+   "steps": 2
+  }
+ },
+ "finale": {
+  "title": "The Memory Book Is Full",
+  "image": "book",
+  "text": [
+   "You have followed the Decatur tour, from the river landing and the houses that survived the war to Bank Street, the depot, the courthouse, Albany, Point Mallard, and the wildlife refuge.",
+   "Tess Mabry and Cal Reed were fictional. The river, the bank, the battle of October 1864, the 1933 retrials, and the people named in the sources were real."
+  ],
+  "cta": {
+   "label": "Plan a visit: Decatur historic walking tours",
+   "url": "https://www.decatur-al.gov/explore/things_to_do/museums_and_tours/historic_district_tours.php"
+  }
+ }
+}
